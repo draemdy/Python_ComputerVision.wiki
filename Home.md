@@ -19,3 +19,4 @@ Use Computer Vision to scroll pages with the webcam.
 
 ## Help link:
 * https://www.youtube.com/watch?v=xumx-_FGLaU
+* https://github.com/ProgrammingHero1/webcamfun
