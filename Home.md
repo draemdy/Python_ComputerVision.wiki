@@ -3,6 +3,8 @@ Welcome to the Python_ComputerVision wiki!
 # OpenCv testing:
 ## Subject
 
+[Kanban GitHub access](https://github.com/draemdy/Python_ComputerVision/projects/1)
+
 ## Help link
 
 
@@ -12,6 +14,8 @@ Welcome to the Python_ComputerVision wiki!
 
 ## Subject 1:
 Use Computer Vision to scroll pages with the webcam.
+
+[Kanban GitHub access](https://github.com/draemdy/Python_ComputerVision/projects/2)
 
 ## Help link:
 * https://www.youtube.com/watch?v=xumx-_FGLaU
