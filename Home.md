@@ -1,8 +1,7 @@
 Welcome to the Python_ComputerVision wiki!
 
-
-regular expression : https://docs.python.org/2/library/re.html
-https://www.youtube.com/watch?v=WQeoO7MI0Bs
+* regular expression : https://docs.python.org/2/library/re.html
+* https://www.youtube.com/watch?v=WQeoO7MI0Bs
 
 # OpenCv testing:
 ## Subject
