@@ -4,18 +4,17 @@ Welcome to the Python_ComputerVision wiki!
 * https://www.youtube.com/watch?v=WQeoO7MI0Bs
 
 # OpenCv testing:
-## Subject
-
 [Kanban GitHub access "Project1:OpenCV"](https://github.com/draemdy/Python_ComputerVision/projects/1)
 
-## Help link
+
+## 1. camera-calibration :
+https://learnopencv.com/camera-calibration-using-opencv/
 
 
 ***
 
 # Web - manage the content of the web:
 
-## Subject 1:
 Use Computer Vision to scroll pages with the webcam.
 
 [Kanban GitHub access "Project2:ComputerVision"](https://github.com/draemdy/Python_ComputerVision/projects/2)
