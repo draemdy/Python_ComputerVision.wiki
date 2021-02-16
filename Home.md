@@ -7,8 +7,11 @@ Welcome to the Python_ComputerVision wiki!
 [Kanban GitHub access "Project1:OpenCV"](https://github.com/draemdy/Python_ComputerVision/projects/1)
 
 
-## 1. camera-calibration :
+## 1. camera-calibration:
 https://learnopencv.com/camera-calibration-using-opencv/
+
+## 2. Treshold:
+
 
 
 ***
@@ -22,3 +25,7 @@ Use Computer Vision to scroll pages with the webcam.
 ## Help link:
 * https://www.youtube.com/watch?v=xumx-_FGLaU
 * https://github.com/ProgrammingHero1/webcamfun
+
+
+##. Game:
+https://www.youtube.com/watch?v=Ojy_qZ5v-JU
